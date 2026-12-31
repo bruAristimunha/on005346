@@ -33,7 +33,7 @@ excerpt of season 1, episode 1 (2013) of the Hunan TV show "Where Are We Going, 
 third-party broadcast content. The dataset authors deposited the file on OpenNeuro (ds005346, 2025-07-13) without a
 statement of redistribution rights; the dataset licence (CC0) does not cover it. No media file was added by this update.
 
-Timing, checked on the MEG files (sub-31 to sub-60): every `task-baba` recording lasts 1519.0 s, the length of the video,
+Timing, checked on the MEG files (sub-31 to sub-60): every `task-baba` recording except sub-54, whose file cannot be read, lasts 1519.0 s, the length of the video,
 and the trigger channel STI1 has the value 6 at its first sample only, so the recording starts at video onset. The FIF
 files have `first_samp` > 0: subtract it from sample indices (or use times relative to the first sample) to get video time.
 
